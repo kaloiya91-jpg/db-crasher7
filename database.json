@@ -6,6 +6,7 @@
     "password": "everx",
     "role": "creator",
     "expiredDate": "9999-12-31"
+    "uid":"UID-ZERO25"
   },
   {
     "telegramId": "8382601642",
@@ -14,6 +15,7 @@
     "password": "kenzi23",
     "role": "member",
     "expiredDate": "9999-12-31"
+    "uid":"UID-KENZI"
   },
   {
     "telegramId": "7085931156",
@@ -22,6 +24,7 @@
     "password": "ali08",
     "role": "creator",
     "expiredDate": "9999-12-31"
+    "uid":"UID-ALI"
   },
   {
     "telegramId": "6539169390",
@@ -30,5 +33,6 @@
     "password": "pojan13",
     "role": "member",
     "expiredDate": "9999-12-31"
+    "uid":"UID-POJAN"
   }
 ]

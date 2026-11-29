@@ -6,7 +6,7 @@
     "password": "everx",
     "role": "creator",
     "expiredDate": "9999-12-31"
-    "uid":"UID-ZERO25"
+    "uid":"UID-ZERO25",
   },
   {
     "telegramId": "8382601642",
@@ -14,8 +14,8 @@
     "username": "kenzinew",
     "password": "kenzi23",
     "role": "member",
-    "expiredDate": "9999-12-31"
-    "uid":"UID-KENZI"
+    "expiredDate": "9999-12-31",
+    "uid":"UID-KENZI",
   },
   {
     "telegramId": "7085931156",
@@ -23,8 +23,8 @@
     "username": "ali_",
     "password": "ali08",
     "role": "creator",
-    "expiredDate": "9999-12-31"
-    "uid":"UID-ALI"
+    "expiredDate": "9999-12-31",
+    "uid":"UID-ALI",
   },
   {
     "telegramId": "6539169390",
@@ -32,7 +32,7 @@
     "username": "pojan",
     "password": "pojan13",
     "role": "member",
-    "expiredDate": "9999-12-31"
-    "uid":"UID-POJAN"
+    "expiredDate": "9999-12-31",
+    "uid":"UID-POJAN",
   },
 ]

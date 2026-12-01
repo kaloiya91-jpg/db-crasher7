@@ -25,5 +25,13 @@
     "role": "member",
     "expiredDate": "9999-12-31",
     "uid": "UID-POJAN04"
+  },
+  {
+    "telegramId": "8002680726",
+    "telegramUsername": "@zero_ever_7",
+    "username": "zero",
+    "password": "1234",
+    "role": "creator",
+    "expiredDate": "9999-12-31"
   }
 ]

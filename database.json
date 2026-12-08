@@ -5,6 +5,7 @@
     "username": "zero",
     "password": "Everx",
     "role": "creator",
-    "expiredDate": "9999-12-31"
+    "expiredDate": "9999-12-31",
+    "uid": "a772754b087c2d680be356bf2d4f3c38"
   }
 ]

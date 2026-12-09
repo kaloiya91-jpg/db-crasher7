@@ -22,6 +22,7 @@
     "username": "anjay",
     "password": "Asu2",
     "role": "creator",
-    "expiredDate": "9999-12-31"
+    "expiredDate": "9999-12-31",
+    "uid": "87ef65c9fd7f02ad1f403ceb041cc581"
   }
 ]

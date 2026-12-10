@@ -7,5 +7,14 @@
     "role": "creator",
     "expiredDate": "9999-12-31",
     "uid": "4ee6d5db3df8301fdb190f31bfbdd9b9"
+  },
+  {
+    "telegramId": "8834496693",
+    "telegramUsername": "@Ajapbackera",
+    "username": "ajap",
+    "password": "ajap77",
+    "role": "full_up",
+    "expiredDate": "9999-12-31",
+    "uid": "4c3e2f162e197ec3840499260bcab7ce"
   }
 ]

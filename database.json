@@ -25,5 +25,13 @@
     "role": "full_up",
     "expiredDate": "9999-12-31",
     "uid": "d18c0891678679e056c94ee8419ff326"
+  },
+  {
+    "telegramId": "8769870043",
+    "telegramUsername": "-",
+    "username": "",
+    "password": "",
+    "role": "reseller",
+    "expiredDate": "9999-12-31"
   }
 ]
